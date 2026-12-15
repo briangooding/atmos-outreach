@@ -1,6 +1,6 @@
 # Atmos Outreach
 
-A single-page app for getting cinematic, ambient and atmospheric music in front of the people most likely to love it.
+Get cinematic, ambient and atmospheric music in front of the people most likely to love it
 
 ## Live
 
