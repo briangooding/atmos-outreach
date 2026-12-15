@@ -2,7 +2,9 @@
 
 A single-page app for getting cinematic, ambient and atmospheric music in front of the people most likely to love it.
 
-Open `index.html` in any browser. There's no server, no account and no build step.
+## Live
+
+N/A: it isn't hosted. Open `index.html` in any browser.
 
 ## What it does
 
@@ -18,7 +20,9 @@ It opens in light mode; switch with the sun and moon icons in the top-right corn
 
 Data is kept in your browser's localStorage. Use **Copy my data** for a backup.
 
-## Importing from a spreadsheet
+## How to use
+
+### Importing from a spreadsheet
 
 **Import from spreadsheet** (top of the track sheet) loads a track from your own catalogue: an Excel `.xlsx` file, a CSV or TSV, a rekordbox or loudness-meter export, or cells copied straight out of Google Sheets, Excel or Numbers. Everything is read in the browser by [`lib/import.js`](lib/import.js); nothing is uploaded.
 
@@ -28,7 +32,7 @@ Data is kept in your browser's localStorage. Use **Copy my data** for a backup.
 
 [`samples/track-catalogue-template.csv`](samples/track-catalogue-template.csv) shows every column the importer reads. Old binary `.xls`, `.ods` and `.numbers` files need saving as `.xlsx` or CSV first.
 
-## Google Sheet sync
+### Google Sheet sync
 
 The **Google Sheet** tab links the app to a Google Sheet you own, and both stay in sync. Changes in the app reach the sheet within seconds. Edits in the sheet come back when the app opens, regains focus, or once a minute. The sheet gets four tabs: Campaign, Track, Projects and Plan. The Track tab includes BPM, key and loudness; a sheet linked before those were added needs the current script pasted in and deployed as a new version to sync them.
 
@@ -39,3 +43,15 @@ Setup takes about two minutes on a computer. Follow the steps in the app's Googl
 `vendor/qrcode.js` is [qrcode-generator](https://github.com/kazuhikoarase/qrcode-generator) 1.4.4 by Kazuhiko Arase (MIT licence).
 
 Platform names and links are starting points. Submission rules change, so check each outlet's current guidelines before you pitch.
+
+## Run locally
+
+Open `index.html` in any browser. There's no server, no account and no build step.
+
+## How it's built
+
+Plain HTML, CSS and JavaScript in `index.html` and `lib/`. Data is kept in your browser's localStorage; use **Copy my data** for a backup. Google Sheet sync uses an Apps Script in `sync/Code.gs`. `vendor/qrcode.js` is [qrcode-generator](https://github.com/kazuhikoarase/qrcode-generator) 1.4.4 by Kazuhiko Arase (MIT licence).
+
+## Deploy
+
+N/A: nothing is published; the app runs from the file.
